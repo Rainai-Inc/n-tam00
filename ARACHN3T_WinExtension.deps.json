@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v10.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v10.0": {
+      "ARACHN3T_WinExtension/1.0.0": {
+        "runtime": {
+          "ARACHN3T_WinExtension.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "ARACHN3T_WinExtension/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}
